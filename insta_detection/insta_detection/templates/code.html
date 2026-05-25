@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Instagram Fake Detector — by username</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Instagram Fake Account Detector</h1>
+    <form action="/predict" method="post">
+      <label>Instagram username</label>
+      <input type="text" name="username" placeholder="e.g. natgeo" required>
+      <button class="btn" type="submit">Predict</button>
+    </form>
+
+    <p class="note">To analyze private accounts you must set <code>INSTA_USER</code> and <code>INSTA_PASS</code> environment variables to an account that follows the target.</p>
+
+    <p style="text-align:center; margin-top:12px;">
+      <a href="/bulk" class="btn" style="width:auto; padding:8px 12px; display:inline-block; margin-top:8px;">Bulk CSV upload</a>
+    </p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Bulk Predict - Upload CSV</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Bulk Predict — Upload CSV</h1>
+    <form action="/bulk_predict" method="post" enctype="multipart/form-data">
+      <label>Select CSV file (must contain a "username" column)</label>
+      <input type="file" name="file" accept=".csv" required>
+      <button class="btn" type="submit">Upload & Predict</button>
+    </form>
+    <p class="note">CSV example:<br><code>username</code><br><code>natgeo</code><br><code>nasa</code></p>
+    <a class="btn" href="/">Back single-predict</a>
+  </div>
+</body>
+</html>
